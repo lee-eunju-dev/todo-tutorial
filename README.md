@@ -2,6 +2,17 @@
 
 [Claude Code Playbook](https://docs.claude-hunt.com) 강의의 실습용 저장소입니다. Next.js 와 shadcn/ui 로 시작하는 작은 Todo 앱을 단계별로 발전시키며 Claude Code 사용법을 익힙니다.
 
+## 프로젝트 소개
+
+우선순위·카테고리·마감일을 갖는 할 일을 관리하는 싱글 페이지 Todo 앱입니다.
+
+- 할 일 추가 / 완료 토글 / 수정 / 삭제
+- 우선순위(높음·보통·낮음), 카테고리(업무·개인·쇼핑), 마감일 지정
+- 진행중 / 완료 상태 필터, 카테고리 필터, 검색
+- 생성일순 / 이름순 / 마감일순 정렬
+- 라이트 · 다크 테마 (<kbd>d</kbd> 키로 전환)
+- 할 일 데이터는 브라우저 로컬 스토리지에 저장
+
 ## 관련 링크
 
 - 강의 본문: https://docs.claude-hunt.com
@@ -14,9 +25,12 @@
 - Tailwind CSS v4
 - shadcn/ui (radix-maia 스타일, taupe 베이스)
 - TypeScript / ESLint / Prettier
+- Vitest / Testing Library
 - 패키지 매니저: bun 1.3.6
 
 ## 시작하기
+
+사전 준비: [bun](https://bun.sh) 1.3.6 이상
 
 ```bash
 bun install
@@ -34,6 +48,8 @@ bun run start      # 빌드 결과 실행
 bun run lint       # ESLint
 bun run typecheck  # tsc --noEmit
 bun run format     # Prettier 포맷팅
+bun run test       # Vitest 테스트 실행
+bun run test:watch # Vitest watch 모드
 ```
 
 ## 챕터별 시작 브랜치
